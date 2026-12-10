@@ -1,0 +1,4 @@
+externalId: 'create_asset_hierarchy'
+interval: '0 0 * * *'
+isPaused: false
+ 
